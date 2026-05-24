@@ -1,0 +1,366 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+
+}
+
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+
+.logo{
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+    height: 50px;
+    width: 100;
+}
+
+.border{
+    border: 2px solid transparent;
+}
+
+.border:hover{
+    border: 2px solid white;
+}
+
+/**box 2**/
+.add-1{
+    color: #cccccc;
+    font-size: 0.8rem;
+    margin-left: 10px;
+}
+
+.add-2{
+    font-size: 1rem;
+    margin-right: 35px;
+}
+
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+
+/**box3**/
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: pink;
+    width: 670px;
+    height: 40px;
+    border-radius: 3px;
+}
+
+.nav-search:hover{
+    border: 3px solid #FF9900;
+}
+.search-select{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border: none;
+}
+
+.search{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    background-color: #FF9900;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+/**box 4 and 5**/
+
+span{
+    font-size: 0.7rem;
+}
+
+.nav-second{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/**box6**/
+
+.nav-cart i{
+    font-size: 35px;
+    
+}
+
+/**pannel**/
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.panel-oops p{
+    display: inline;
+    margin-left: 15px;
+}
+
+.panel-oops{
+    width: 70%;
+    color: white;
+    font-size: 0.85rem;
+}
+
+.panel-deals{
+    font-size: 0.9;
+    font-weight: 700;
+}
+
+/** hero-section**/
+.hero-section{
+    background-image: url(hero_image.jpg);
+    height: 350px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+ }
+
+ .hero-text{
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 0.85rem;
+    width: 90%;
+    margin: 25px;
+ }
+
+ .hero-text a{ 
+    color: #007185;
+
+ }
+
+/**shop section**/
+
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: #e2e7e6;
+}
+
+.shop-row {
+    display: flex;
+    justify-content: space-between; /* Spreads the 4 boxes evenly across the width */
+    gap: 20px; /* Space between individual boxes side-by-side */
+    width: 100%;
+}
+
+.box{
+    height: 400px;
+    width: 20%;
+    margin-left: 10px;
+    border: 2px solid black;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+    position: relative;
+    justify-content: space-evenly;
+    
+}
+
+.box-image{
+    height: 300px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-size: cover;
+}
+
+.box-1 p{
+    margin-bottom: 0px;
+}
+
+.box-content{
+    margin-left: 15px;
+    margin-right: 15px;
+    
+}
+
+.box-content p{
+    color:#007185 ;
+}
+
+/**footer**/
+
+/* General Reset styles for footer elements */
+footer {
+    font-family: Arial, sans-serif;
+    background-color: #232f3e;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer a {
+    text-decoration: none;
+    color: #dddddd;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Panel 1: Back to Top Banner */
+.footer-panel1 {
+    background-color: #37475a;
+    height: 50px;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-panel1 a {
+    color: white;
+    width: 100%;
+    text-align: center;
+    line-height: 50px;
+}
+
+/* Panel 2: Main Directory Links (Flexbox Grid) */
+.footer-panel2 {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-panel2 ul p {
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+    margin-bottom: 14px;
+}
+
+.footer-panel2 ul li {
+    margin-bottom: 10px;
+}
+
+.footer-panel2 ul a {
+    font-size: 14px;
+    color: #DDD;
+}
+
+/* Panel 3: Middle Divider with Logo and Country Selectors */
+.footer-panel3 {
+    border-top: 1px solid #3a4553;
+    background-color: #232f3e;
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Placeholder box for Amazon Logo asset */
+.logo1 {
+    background-image: url('https://pngimg.com/uploads/amazon/amazon_PNG11.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 80px;
+    height: 30px;
+    margin-top: 5px;
+}
+
+.footer-settings {
+    display: flex;
+    gap: 10px;
+}
+
+.setting-box {
+    border: 1px solid #848688;
+    border-radius: 3px;
+    padding: 6px 10px;
+    font-size: 12px;
+    color: #CCC;
+    cursor: pointer;
+}
+
+/* Panel 4: Dark Bottom Complex Sub-Footer Layout */
+.footer-panel4 {
+    background-color: #131a22;
+    padding: 40px 0 30px 0;
+}
+
+.footer-grid {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    column-gap: 20px;
+    row-gap: 20px;
+    padding: 0 20px;
+}
+
+.grid-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.grid-item a {
+    color: #DDD;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.grid-item span {
+    color: #999;
+    font-size: 10px;
+    margin-top: 2px;
+    line-height: 1.2;
+}
+
+/* Legal Footer Alignment */
+.footer-legal {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 11px;
+}
+
+.legal-links a {
+    margin: 0 10px;
+    color: #DDD;
+}
+
+.copyright {
+    color: #999;
+    margin-top: 10px;
+}
